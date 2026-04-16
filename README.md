@@ -47,7 +47,7 @@ cd frontend
 pnpm install
 pnpm run dev
 Open http://localhost:5173 for frontend, http://localhost:8000 for backend.
-
+```
 
 Screenshots
 
